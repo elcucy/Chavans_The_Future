@@ -1,0 +1,7 @@
+{
+  "name": "Chavans - The Future",
+  "description": "A modern, responsive corporate website for Chavans, featuring AI-powered customer support and a sleek portfolio showcase.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
